@@ -1,13 +1,16 @@
-import { ScreenContent } from 'components/ScreenContent';
-import { StatusBar } from 'expo-status-bar';
+import { View } from '@/components/Themed'
+import React from 'react'
 
-import './global.css';
-
-export default function App() {
+function App() {
   return (
-    <>
-      <ScreenContent title="Home" path="App.tsx"></ScreenContent>
-      <StatusBar style="auto" />
-    </>
-  );
+    <View className="flex-1 justify-center items-center">
+      <View className="bg-blue-500 p-4 rounded-lg">
+        <View className="bg-white p-2 rounded">
+          <View className="text-center text-black">Hello, NativeWind!</View>
+        </View>
+      </View>
+    </View>
+  )
 }
+
+export default App
